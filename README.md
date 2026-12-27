@@ -28,7 +28,10 @@ TPDocker/
 ## Atelier 1 — Construire et publier ses propres images
 
 ### Lien Docker Hub
-- **Image publiée :** `https://hub.docker.com/r/<VOTRE_UTILISATEUR_DOCKERHUB>/monapp` *(à compléter après `docker login` et `docker push` ; lors du TP, l'image a également été testée sur un registry local `localhost:5001/monapp:1.0` et `1.1`)*.
+- **Dépôt Docker Hub :** https://hub.docker.com/r/omrano13/monapp
+- **Images publiées :**
+  - `omrano13/monapp:1.1` (Atelier 1 — digest `sha256:56e259485439ad498cbad0799d023a736dbe23a6a953d927c280a4122803a389`)
+  - `omrano13/monapp:3.0` (Atelier 2 — digest `sha256:191eed22babbd39f932747419704bcdfecde200d1d3396c56a55bb9c46fc3755`)
 
 ### 1. Application Flask (`app/`)
 Contient `app.py`, `requirements.txt`, `Dockerfile` et `.dockerignore` (excluant `.git`, `__pycache__`, `*.pyc`, `.env`).
